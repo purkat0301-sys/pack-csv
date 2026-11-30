@@ -1,0 +1,5 @@
+sku,carton_id,qty,line_qty,net_weight,gross_weight
+WIDGET-A,C-1,6,10,3.0,3.5
+WIDGET-A,C-2,3,10,2.0,2.4
+WIDGET-B,C-3,4,4,5.0,4.0
+WIDGET-C,C-4,1,1,0.5,0.6
