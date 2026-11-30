@@ -1,0 +1,28 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": [
+        "pack-csv",
+        "examples/packing.csv",
+        "--invoice",
+        "examples/invoice.csv"
+      ],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "pack-csv examples/packing.csv --invoice examples/invoice.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": [
+        "pack-csv",
+        "examples/packing-clean.csv",
+        "--invoice",
+        "examples/invoice-clean.csv"
+      ],
+      "expect_exit": 0,
+      "cols": 100,
+      "title": "pack-csv examples/packing-clean.csv --invoice examples/invoice-clean.csv"
+    }
+  ]
+}

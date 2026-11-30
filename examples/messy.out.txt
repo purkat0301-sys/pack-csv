@@ -1,0 +1,6 @@
+4 packing-list row(s), 3 sku(s): 5 error(s), 0 warning(s)
+  WIDGET-B: error: gross-lt-net: row 3: gross 4.0 is less than net 5.0
+  WIDGET-A: error: carton-sum: carton qtys sum to 9, line_qty is 10
+  WIDGET-A: error: invoice-qty-short: packed 9, invoiced 10
+  WIDGET-C: error: missing-on-invoice: packed 1, not on the invoice
+  WIDGET-D: error: missing-on-pack: invoiced 2, not on the packing list
